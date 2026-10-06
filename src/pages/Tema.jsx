@@ -3,8 +3,11 @@ import Img from "../components/img/Img";
 import style from "./Tema.module.css";
 
 import tema from "../data/Temas.json";
+import { useState } from "react";
 
 const Tema = () => {
+    const [temaD, setTemaD] = useState(3);
+
     return (
         <div className={style.container}>
             <div className={style.area_info}>
@@ -20,16 +23,13 @@ const Tema = () => {
                             TEMA:
                         </span>
                         <span className={style.foco}>
-                            {tema[2].tema}
+                            {tema[temaD].tema}
                         </span>
 
                     </div>
 
                 </div>
             </div>
-            {/* 1
-2
-3 */}
 
             <div className={style.referencia_biblicas}>
 
@@ -37,7 +37,7 @@ const Tema = () => {
 
                     <h1 className={style.livros}>
                         {
-                            tema[2].livros.map((livro, pos) => {
+                            tema[temaD].livros.map((livro, pos) => {
                                 return (
 
                                     <li key={pos}>

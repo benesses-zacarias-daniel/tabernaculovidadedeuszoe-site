@@ -98,5 +98,31 @@
         "vers": "E disse-me: Filho do homem, eu te envio aos filhos de Israel, às nações rebeldes que se rebelaram contra mim; eles e seus pais transgrediram contra mim até este mesmo dia."
       }
     ]
+  },
+  {
+    "id": 4,
+    "livro": "ISAÍAS 38 : 1 - 5",
+    "versiculos": [
+      {
+        "num_vers": 1,
+        "vers": "Naqueles dias, Ezequias adoeceu de uma enfermidade mortal; e veio a ele Isaías, filho de Amoz, o profeta, e lhe disse: Assim diz o Senhor: Põe em ordem a tua casa, porque morrerás e não viverás."
+      },
+      {
+        "num_vers": 2,
+        "vers": "Então, virou Ezequias o rosto para a parede e orou ao Senhor."
+      },
+      {
+        "num_vers": 3,
+        "vers": "E disse: Ah! Senhor, lembra-te, peço-te, de que andei diante de ti em verdade e com coração perfeito e fiz o que era reto aos teus olhos. E chorou Ezequias muitíssimo."
+      },
+      {
+        "num_vers": 4,
+        "vers": "Então, veio a palavra do Senhor a Isaías, dizendo:"
+      },
+      {
+        "num_vers": 5,
+        "vers": "Vai e dize a Ezequias: Assim diz o Senhor, o Deus de Davi, teu pai: Ouvi a tua oração e vi as tuas lágrimas; eis que acrescentarei aos teus dias quinze anos."
+      }
+    ]
   }
 ]
