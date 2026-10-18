@@ -6,7 +6,7 @@ import tema from "../data/Temas.json";
 import { useState } from "react";
 
 const Tema = () => {
-    const [temaD, setTemaD] = useState(3);
+    const [temaD, setTemaD] = useState(4);
 
     return (
         <div className={style.container}>
@@ -19,9 +19,9 @@ const Tema = () => {
                 <div className={style.tema}>
 
                     <div className={style.linhaTema}>
-                        <span className={style.tituloTema}>
+                        {/* <span className={style.tituloTema}>
                             TEMA:
-                        </span>
+                        </span> */}
                         <span className={style.foco}>
                             {tema[temaD].tema}
                         </span>

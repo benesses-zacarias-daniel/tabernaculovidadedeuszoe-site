@@ -4,7 +4,7 @@ import Button from "../components/button/Button"
 import { useState } from "react";
 
 const Leitura = () => {
-    const [posLeitura, setPosLeitur] = useState(4);
+    const [posLeitura, setPosLeitur] = useState(5);
 
     const onClickLeitura = (val) => {
         setPosLeitur(posLeitura + val);;

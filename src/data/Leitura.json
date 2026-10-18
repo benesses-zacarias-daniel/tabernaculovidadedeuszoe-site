@@ -124,5 +124,61 @@
         "vers": "Vai e dize a Ezequias: Assim diz o Senhor, o Deus de Davi, teu pai: Ouvi a tua oração e vi as tuas lágrimas; eis que acrescentarei aos teus dias quinze anos."
       }
     ]
+  },
+  {
+    "id": 5,
+    "livro": "I Pedro 5 : 8 - 10",
+    "versiculos": [
+      {
+        "num_vers": 8,
+        "vers": "Sede sóbrios, vigiai, porque o diabo, vosso adversário, anda em derredor, bramando como leão, buscando a quem possa tragar;"
+      },
+      {
+        "num_vers": 9,
+        "vers": "ao qual resisti firmes na fé, sabendo que as mesmas aflições se cumprem entre os vossos irmãos no mundo."
+      },
+      {
+        "num_vers": 10,
+        "vers": " E o Deus de toda a graça, que em Cristo Jesus vos chamou à sua eterna glória, depois de haverdes padecido um pouco, ele mesmo vos aperfeiçoará, confirmará, fortificará e fortalecerá."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "livro": "Efésios 6: 10 - 17",
+    "versiculos": [
+      {
+        "num_vers": 10,
+        "vers": "No demais, irmãos meus, fortalecei-vos no Senhor e na força do seu poder."
+      },
+      {
+        "num_vers": 11,
+        "vers": "Revesti-vos de toda a armadura de Deus, para que possais estar firmes contra as astutas ciladas do diabo;"
+      },
+      {
+        "num_vers": 12,
+        "vers": "porque não temos que lutar contra carne e sangue, mas, sim, contra os principados, contra as potestades, contra os príncipes das trevas deste século, contra as hostes espirituais da maldade, nos lugares celestiais."
+      },
+      {
+        "num_vers": 13,
+        "vers": "Portanto, tomai toda a armadura de Deus, para que possais resistir no dia mau e, havendo feito tudo, ficar firmes."
+      },
+      {
+        "num_vers": 14,
+        "vers": "Estai, pois, firmes, tendo cingidos os vossos lombos com a verdade, e vestida a couraça da justiça,"
+      },
+      {
+        "num_vers": 15,
+        "vers": "e calçados os pés na preparação do evangelho da paz;"
+      },
+      {
+        "num_vers": 16,
+        "vers": "tomando sobretudo o escudo da fé, com o qual podereis apagar todos os dardos inflamados do maligno."
+      },
+      {
+        "num_vers": 17,
+        "vers": "Tomai também o capacete da salvação e a espada do Espírito, que é a palavra de Deus,"
+      }
+    ]
   }
 ]
