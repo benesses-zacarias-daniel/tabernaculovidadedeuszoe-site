@@ -3,10 +3,15 @@ import Img from "../components/img/Img";
 import style from "./Tema.module.css";
 
 import tema from "../data/Temas.json";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const Tema = () => {
-    const [temaD, setTemaD] = useState(4);
+
+    const [temaD, setTemaD] = useState(0);
+
+    useEffect(() => {
+        setTemaD(6);
+    }, []);
 
     return (
         <div className={style.container}>
@@ -19,12 +24,12 @@ const Tema = () => {
                 <div className={style.tema}>
 
                     <div className={style.linhaTema}>
-                        {/* <span className={style.tituloTema}>
-                            TEMA:
-                        </span> */}
                         <span className={style.foco}>
                             {tema[temaD].tema}
                         </span>
+                        {tema[temaD].subtema && (<span className={style.tituloTema}>
+                            {tema[temaD].subtema}
+                        </span>)}
 
                     </div>
 
