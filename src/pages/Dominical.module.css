@@ -1,0 +1,346 @@
+/* =====================================
+   PAINEL PRINCIPAL
+===================================== */
+
+.painelEnsinos {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+
+    box-sizing: border-box;
+    overflow: hidden;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px 35px;
+
+    color: #0d2b7a;
+
+    background:
+        radial-gradient(circle at top center,
+            rgba(25, 72, 184, 0.05),
+            transparent 45%),
+        #ffffff;
+
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* =====================================
+   ÁREA PRINCIPAL
+===================================== */
+
+.corpoEnsinos {
+    width: 100%;
+    max-width: 1150px;
+
+    height: 100%;
+    min-height: 0;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   TEMA
+===================================== */
+
+.blocoTema {
+    width: 100%;
+
+    flex-shrink: 0;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+}
+
+.tituloPrincipal {
+    margin: 0;
+
+    color: #0d2b7a;
+
+    font-size: clamp(27px, 3.8vw, 39px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0.5px;
+}
+
+.tituloSecundario {
+    margin: 18px 0 0;
+
+    color: #315b91;
+
+    font-size: clamp(21px, 2.8vw, 29px);
+
+    font-weight: normal;
+
+    line-height: 1.35;
+}
+
+
+/* =====================================
+   LIVROS / REFERÊNCIAS BÍBLICAS
+===================================== */
+
+.blocoLivros {
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    margin: 5px 0;
+}
+
+.livro {
+    color: #0d2b7a;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(17px, 2vw, 21px);
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* =====================================
+   CITAÇÕES
+===================================== */
+
+.listaCitacoes {
+    width: 100%;
+
+    flex: 1;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    gap: 12px;
+
+    padding: 10px 15px;
+
+    box-sizing: border-box;
+}
+
+.blocoCitacao {
+    width: 100%;
+    max-width: 1050px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 1;
+
+    min-height: 0;
+}
+
+.textoOriginal {
+    margin: 0;
+
+    color: #0d2b7a;
+
+    font-size: clamp(20px, 2.6vw, 27px);
+
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+.textoTraduzido {
+    max-width: 1000px;
+
+    margin: 12px 0 0;
+
+    color: #315b91;
+
+    font-size: clamp(19px, 2.4vw, 25px);
+
+    font-weight: 500;
+
+    line-height: 1.4;
+}
+
+.fonteCitacao {
+    display: block;
+
+    margin-top: 12px;
+
+    color: #987313;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(14px, 1.6vw, 17px);
+
+    font-weight: bold;
+
+    letter-spacing: 0.5px;
+
+    text-align: center;
+}
+
+
+/* =====================================
+   NAVEGAÇÃO TRANSPARENTE
+===================================== */
+
+.controleEnsinos {
+    position: fixed;
+
+    right: 15px;
+    bottom: 12px;
+
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 5px;
+
+    background: transparent;
+
+    opacity: 0.35;
+
+    transition: opacity 0.3s ease;
+}
+
+.controleEnsinos:hover {
+    opacity: 1;
+}
+
+.botaoNavegacao {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(13, 43, 122, 0.4);
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: #0d2b7a;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.botaoNavegacao:disabled {
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+
+.indicadorEnsino {
+    color: #0d2b7a;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   SEM ENSINOS
+===================================== */
+
+.semEnsinos {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+}
+
+
+/* =====================================
+   AJUSTE PARA 800 x 600
+===================================== */
+
+@media (max-height: 650px) {
+
+    .painelEnsinos {
+        padding: 16px 28px;
+    }
+
+    .corpoEnsinos {
+        justify-content: space-around;
+    }
+
+    .tituloPrincipal {
+        font-size: clamp(25px, 3.4vw, 31px);
+    }
+
+    .tituloSecundario {
+        margin-top: 10px;
+        font-size: clamp(19px, 2.5vw, 23px);
+    }
+
+    .listaCitacoes {
+        gap: 8px;
+        padding: 5px 10px;
+    }
+
+    .textoOriginal {
+        font-size: clamp(18px, 2.3vw, 22px);
+        line-height: 1.25;
+    }
+
+    .textoTraduzido {
+        margin-top: 7px;
+        font-size: clamp(17px, 2.1vw, 21px);
+        line-height: 1.3;
+    }
+
+    .fonteCitacao {
+        margin-top: 6px;
+        font-size: 13px;
+    }
+
+    .blocoLivros {
+        margin: 2px 0;
+    }
+
+    .livro {
+        font-size: 17px;
+    }
+}

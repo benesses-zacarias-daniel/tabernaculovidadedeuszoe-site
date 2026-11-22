@@ -218,5 +218,19 @@
         "vers": "Não se aparte da tua boca o livro desta lei; antes medita nele dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto nele está escrito; porque então farás prosperar o teu caminho, e serás bem sucedido."
       }
     ]
+  },
+  {
+    "id": 8,
+    "livro": "Salmos 42: 1 - 2",
+    "versiculos": [
+      {
+        "num_vers": 1,
+        "vers": "Assim como o cervo brama pelas correntes das águas, assim suspira a minha alma por ti, ó Deus!"
+      },
+      {
+        "num_vers": 2,
+        "vers": "A minha alma tem sede de Deus, do Deus vivo; quando entrarei e me apresentarei ante a face de Deus?"
+      }
+    ]
   }
 ]
