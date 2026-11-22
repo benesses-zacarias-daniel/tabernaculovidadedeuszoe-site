@@ -66,18 +66,6 @@ const Menu = ({ mostrarIcone = false, mostrarMenu = false, onClickOcultar, class
                                 }} className={classeBtnMenu} />
 
                             </Link>
-                            {/* <Link to={"/dom"} className={`${classeLinkMenu} ${(paginaActiva === "/dom") ? style.pagina_activa : ""}`}>
-                                <Button children={
-                                    <>
-                                         {mostrarIconesMenu && (<Img src={(paginaActiva === "/dom") ? "" : Home} alt={"Ícone de Casa"} className={style.img_menu} />
-                                        )} 
-                                        <p>Dominical</p>
-                                    </>
-                                } onClick={() => {
-                                    onClickOcultar(false);
-                                }} className={classeBtnMenu} />
-
-                            </Link> */}
                             <Link to={"/leitura"} className={`${classeLinkMenu} ${(paginaActiva === "/leitura") ? style.pagina_activa : ""}`}>
                                 <Button children={
                                     <>

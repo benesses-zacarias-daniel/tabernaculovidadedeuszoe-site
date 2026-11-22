@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import style from "./Dominical.module.css";
-import ensinos from "../data/EscolaDominical.json";
+import ensinos from "../data/Dominical.json";
 
 const Dominical = () => {
 

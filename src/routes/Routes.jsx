@@ -3,7 +3,6 @@ import Tema from "../pages/Tema"
 import Hinario from "../pages/Hinario"
 import Leitura from "../pages/Leitura"
 import LeituraOnline from "../pages/LeituraOnline"
-import EscolaDominical from "../pages/EscolaDominical"
 import Dominical from "../pages/Dominical"
 
 const Rotas = () => {
@@ -14,7 +13,6 @@ const Rotas = () => {
             <Route path="/leitura" element={<Leitura />} />
             <Route path="/leituraonline" element={<LeituraOnline />} />
             <Route path="/escoladominical" element={<Dominical />} />
-            {/* <Route path="/dom" element={<EscolaDominical />} /> */}
         </Routes>
     )
 }

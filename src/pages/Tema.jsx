@@ -59,7 +59,7 @@ const Tema = () => {
             <div className={style.referencia_biblicas}>
 
                 <div>
-                    {/* 
+
                     <h1 className={style.livros}>
                         {
                             tema[temaD].livros.map((livro, pos) => {
@@ -71,7 +71,7 @@ const Tema = () => {
                                 )
                             })
                         }
-                    </h1> */}
+                    </h1>
 
                 </div>
 
