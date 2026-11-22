@@ -27,9 +27,9 @@ const Tema = () => {
                         <span className={style.foco}>
                             {tema[temaD].tema}
                         </span>
-                        {tema[temaD].subtema && (<span className={style.tituloTema}>
+                        {/* {tema[temaD].subtema && (<span className={style.tituloTema}>
                             {tema[temaD].subtema}
-                        </span>)}
+                        </span>)} */}
 
                     </div>
 
