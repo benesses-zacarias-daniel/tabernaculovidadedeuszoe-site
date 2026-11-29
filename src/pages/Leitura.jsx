@@ -10,7 +10,7 @@ const Leitura = () => {
         setPosLeitur(posLeitura + val);;
     };
     useEffect(() => {
-        setPosLeitur(8)
+        setPosLeitur(9)
     }, [])
     return (
         <div className={style.container}>

@@ -232,5 +232,87 @@
         "vers": "A minha alma tem sede de Deus, do Deus vivo; quando entrarei e me apresentarei ante a face de Deus?"
       }
     ]
+  },
+  {
+    "id": 9,
+    "livro": " I Crônicas 17 : 1 - 8 ",
+    "versiculos": [
+      {
+        "num_vers": 1,
+        "vers": "Sucedeu, pois, que, morando Davi já em sua casa, disse Davi ao profeta Natã: Eis que moro em casa de cedros, mas a arca do concerto do Senhor está debaixo de cortinas."
+      },
+      {
+        "num_vers": 2,
+        "vers": "Então, Natã disse a Davi: Tudo quanto tens no teu coração faze, porque Deus é contigo."
+      },
+      {
+        "num_vers": 3,
+        "vers": "Mas sucedeu, na mesma noite, que a palavra do Senhor veio a Natã, dizendo:"
+      },
+      {
+        "num_vers": 4,
+        "vers": "Vai e dize a Davi, meu servo: Assim diz o Senhor: Tu me não edificarás uma casa para morar,"
+      },
+      {
+        "num_vers": 5,
+        "vers": "porque em casa nenhuma morei, desde o dia em que fiz subir a Israel, até ao dia de hoje; mas fui de tenda em tenda e de tabernáculo em tabernáculo."
+      },
+      {
+        "num_vers": 6,
+        "vers": "Por todas as partes por onde andei com todo o Israel, porventura, falei alguma palavra a algum dos juízes de Israel, a quem ordenei que apascentasse o meu povo, dizendo: Por que me não edificais uma casa de cedros?"
+      },
+      {
+        "num_vers": 7,
+        "vers": "Agora, pois, assim dirás a meu servo, a Davi: Assim diz o Senhor dos Exércitos: Eu te tirei do curral, de detrás das ovelhas, para que fosses chefe do meu povo de Israel."
+      },
+      {
+        "num_vers": 8,
+        "vers": "E estive contigo por toda parte por onde foste, e de diante de ti exterminei todos os teus inimigos, e te fiz um nome como o nome dos grandes que estão na terra."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "livro": "Apocalipse 21 : 1 - 7",
+    "versiculos": [
+      {
+        "num_vers": 1,
+        "vers": "E vi um novo céu e uma nova terra. Porque já o primeiro céu e a primeira terra passaram, e o mar já não existe."
+      },
+      {
+        "num_vers": 2,
+        "vers": "E eu, João, vi a Santa Cidade, a nova Jerusalém, que de Deus descia do céu, adereçada como uma esposa ataviada para o seu marido."
+      },
+      {
+        "num_vers": 3,
+        "vers": "E ouvi uma grande voz do céu, que dizia: Eis aqui o tabernáculo de Deus com os homens, pois com eles habitará, e eles serão o seu povo, e o mesmo Deus estará com eles e será o seu Deus."
+      },
+      {
+        "num_vers": 4,
+        "vers": "E Deus limpará de seus olhos toda lágrima, e não haverá mais morte, nem pranto, nem clamor, nem dor, porque já as primeiras coisas são passadas."
+      },
+      {
+        "num_vers": 5,
+        "vers": "E o que estava assentado sobre o trono disse: Eis que faço novas todas as coisas. E disse-me: Escreve, porque estas palavras são verdadeiras e fiéis."
+      },
+      {
+        "num_vers": 6,
+        "vers": "E disse-me mais: Está cumprido; Eu sou o Alfa e o Ômega, o Princípio e o Fim. A quem quer que tiver sede, de graça lhe darei da fonte da água da vida."
+      },
+      {
+        "num_vers": 7,
+        "vers": "Quem vencer herdará todas as coisas, e eu serei seu Deus, e ele será meu filho."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "livro": "Isaías 66 : 1",
+    "versiculos": [
+      {
+        "num_vers": 1,
+        "vers": "Assim diz o Senhor: O céu é o meu trono, e a terra, o escabelo dos meus pés. Que casa me edificaríeis vós? E que lugar seria o do meu descanso?"
+      }
+    ]
   }
 ]
