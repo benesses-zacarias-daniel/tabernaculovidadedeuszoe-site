@@ -35,7 +35,9 @@
 
     background: #0d2b7a;
     color: #ffffff;
-
+    border: 0px solid #c79a1f;
+    border-top-left-radius: 10px !important;
+    border-top-right-radius: 10px !important;
     border-bottom: 2px solid #c79a1f;
 
     box-sizing: border-box;
