@@ -109,17 +109,22 @@
 /* ==========================================
    CAMPO DE NAVEGAÇÃO DO VERSÍCULO
 ========================================== */
+/* ==========================================
+   NAVEGAÇÃO PERSONALIZADA
+========================================== */
 
 .acoes {
     display: flex;
     align-items: center;
+    gap: 5px;
     flex-shrink: 0;
 }
+
+/* CAMPO NUMÉRICO */
 
 .irPara {
     width: 65px;
     height: 28px;
-
     padding: 0 5px;
 
     border: 1px solid rgba(255, 255, 255, 0.5);
@@ -130,6 +135,7 @@
 
     font-size: 13px;
     outline: none;
+    box-sizing: border-box;
 }
 
 .irPara:focus {
@@ -139,6 +145,62 @@
 
 .irPara::placeholder {
     color: rgba(255, 255, 255, 0.8);
+}
+
+/* REMOVER SETAS NATIVAS */
+
+.irPara::-webkit-inner-spin-button,
+.irPara::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.irPara {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+/* CONTROLES DAS SETAS */
+
+.controlesVersiculo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+}
+
+/* BOTÕES DAS SETAS */
+
+.setaVersiculo {
+    width: 23px;
+    height: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 3px;
+
+    background: #0d2b7a;
+    color: #ffffff;
+
+    font-size: 8px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.setaVersiculo:hover {
+    background: #ffffff;
+    color: #0d2b7a;
+}
+
+.setaVersiculo:active {
+    background: #0d2b7a;
 }
 
 /* ==========================================

@@ -200,7 +200,35 @@ const Leitura = () => {
             alert(`O versículo ${numero} não existe neste capítulo.`);
         }
     };
+    // NAVEGAR PELOS VERSÍCULOS COM AS SETAS
+    const alterarVersiculo = (direcao) => {
+        if (versiculos.length === 0) return;
 
+        const numeroAtual = Number(versiculoInput);
+
+        let indiceAtual = versiculos.findIndex(
+            (v) => v.number === numeroAtual
+        );
+
+        // Se o número digitado não existir, usa o versículo selecionado
+        if (indiceAtual === -1) {
+            indiceAtual = versiculos.findIndex(
+                (v) => v.number === versiculoSelecionado
+            );
+        }
+
+        if (indiceAtual === -1) indiceAtual = 0;
+
+        const novoIndice = Math.max(
+            0,
+            Math.min(indiceAtual + direcao, versiculos.length - 1)
+        );
+
+        const novoNumero = versiculos[novoIndice].number;
+
+        setVersiculoInput(String(novoNumero));
+        focarVersiculo(novoNumero);
+    };
     // LIVRO ATUAL
     const livroAtual = livros.find(
         (livro) => livro.abbrev.pt === livroSelecionado
@@ -289,17 +317,35 @@ const Leitura = () => {
                         type="number"
                         min="1"
                         value={versiculoInput}
-                        onChange={(event) => {
-                            const numero = event.target.value;
-                            setVersiculoInput(numero);
-
-                            if (numero && Number(numero) > 0) {
-                                focarVersiculo(Number(numero));
-                            }
-                        }}
+                        onChange={(event) =>
+                            setVersiculoInput(event.target.value)
+                        }
+                        onKeyDown={procurarVersiculo}
                         placeholder="Nº"
                         aria-label="Número do versículo"
                     />
+
+                    <div className={style.controlesVersiculo}>
+                        <button
+                            type="button"
+                            className={style.setaVersiculo}
+                            onClick={() => alterarVersiculo(1)}
+                            aria-label="Próximo versículo"
+                            title="Próximo versículo"
+                        >
+                            ▲
+                        </button>
+
+                        <button
+                            type="button"
+                            className={style.setaVersiculo}
+                            onClick={() => alterarVersiculo(-1)}
+                            aria-label="Versículo anterior"
+                            title="Versículo anterior"
+                        >
+                            ▼
+                        </button>
+                    </div>
                 </div>
 
             </div>
