@@ -42,7 +42,7 @@ const Menu = ({ mostrarIcone = false, mostrarMenu = false, onClickOcultar, class
                             </div>
                         </div>)}
                         <div className={style.area_menu}>
-                            <Link to={"/"} className={`${classeLinkMenu} ${(paginaActiva === "/") ? style.pagina_activa : ""}`}>
+                            <Link to={"/tema"} className={`${classeLinkMenu} ${(paginaActiva === "/") ? style.pagina_activa : ""}`}>
                                 <Button children={
                                     <>
                                         {/* {mostrarIconesMenu && (<Img src={(paginaActiva === "/") ? "" : Home} alt={"Ícone de Casa"} className={style.img_menu} />
