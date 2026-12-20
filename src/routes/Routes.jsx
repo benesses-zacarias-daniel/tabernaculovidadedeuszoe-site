@@ -4,7 +4,8 @@ import Hinario from "../pages/Hinario"
 import Leitura from "../pages/Leitura"
 import LeituraOnline from "../pages/LeituraOnline"
 import Dominical from "../pages/Dominical"
-import Tabernaculo from "./pages/Tabernaculo/Tabernaculo";
+import Tabernaculo from "../pages/Tabernaculo"
+
 
 const Rotas = () => {
     return (
