@@ -1,0 +1,142 @@
+.container {
+    width: 100%;
+    height: 100vh;
+    min-height: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at center,
+            #ffffff 0%,
+            #f5f7fc 55%,
+            #e8edf8 100%);
+
+    color: #1d2433;
+}
+
+.conteudo {
+    width: 90%;
+    max-width: 900px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+.logo {
+    width: clamp(180px, 28vw, 300px);
+    height: auto;
+
+    object-fit: contain;
+
+    margin-bottom: 30px;
+
+    filter: drop-shadow(0 8px 15px rgba(13, 43, 122, 0.12));
+}
+
+.conteudo h1 {
+    margin: 0;
+
+    color: #0d2b7a;
+
+    font-size: clamp(28px, 4vw, 46px);
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+.linha {
+    width: 180px;
+    height: 4px;
+
+    margin: 25px 0;
+
+    border-radius: 10px;
+
+    background: linear-gradient(90deg,
+            transparent,
+            #c79a1f,
+            #ffe082,
+            #c79a1f,
+            transparent);
+}
+
+.mensagem {
+    margin: 0;
+
+    color: #1d2433;
+
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 600;
+}
+
+.subMensagem {
+    margin-top: 18px;
+
+    color: #0d2b7a;
+
+    font-size: clamp(16px, 2vw, 22px);
+    font-style: italic;
+}
+
+
+/* ==========================================
+   BOTÃO DE ACESSO DISCRETO
+========================================== */
+
+.acesso {
+    position: absolute;
+
+    right: 15px;
+    bottom: 12px;
+
+    padding: 8px 14px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #0d2b7a;
+    color: #ffffff;
+
+    font-size: 13px;
+
+    opacity: 0;
+    cursor: pointer;
+
+    transition: opacity 0.25s ease;
+}
+
+.container:hover .acesso,
+.acesso:focus-visible {
+    opacity: 0.65;
+}
+
+.acesso:hover {
+    opacity: 1 !important;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 600px) {
+    .logo {
+        width: 190px;
+    }
+
+    .conteudo h1 {
+        font-size: 27px;
+    }
+
+    .mensagem {
+        font-size: 23px;
+    }
+}
