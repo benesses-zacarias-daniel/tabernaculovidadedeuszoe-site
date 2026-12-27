@@ -10,7 +10,7 @@ const Tema = () => {
     const [temaD, setTemaD] = useState(0);
 
     useEffect(() => {
-        setTemaD(10);
+        setTemaD(11);
     }, []);
 
     return (
